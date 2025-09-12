@@ -22,7 +22,7 @@
     "dotenv": "16.4.7",
     "drizzle-orm": "0.43.1",
     "fetch-to-node": "2.1.0",
-    "hono": "4.7.10",
+    "hono": "4.9.7",
     "octokit": "5.0.2",
     "nanoid": "5.1.5",
     "resend": "4.5.1",
