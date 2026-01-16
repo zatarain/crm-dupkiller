@@ -18,7 +18,7 @@
     "@hono/zod-validator": "0.6.0",
     "@fiberplane/hono": "0.5.2",
     "@modelcontextprotocol/sdk": "1.12.1",
-    "ai": "4.3.16",
+    "ai": "5.0.52",
     "dotenv": "16.4.7",
     "drizzle-orm": "0.43.1",
     "fetch-to-node": "2.1.0",
